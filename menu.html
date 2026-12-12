@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Menu - Plant Palette</title>
+  <!-- Asked AI to write the code that imports the Google Fonts used in Figma -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400..700&family=Fraunces:ital,opsz,wght,SOFT,WONK@0,9..144,400..600,0..100,0..1;1,9..144,400..600,0..100,0..1&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+
+  <!-- Header (fixed top) -->
+  <header class="site-header">
+    <div class="wrap site-header_inner">
+      <a class="site-header_logo" href="index.html"><img src="assets/icons/logo.svg" alt="Plant Palette" width="124" height="46"></a>
+      <nav class="site-nav" aria-label="Main">
+        <a href="index.html">Home</a>
+        <!-- I told AI the current page needs to be marked in the nav bar; AI used the aria-current="page" attribute to mark it -->
+        <a href="menu.html" aria-current="page">Menu</a>
+        <!-- This item has no page yet, so no link is attached -->
+        <a>Our Story</a>
+        <!-- This item has no page yet, so no link is attached -->
+        <a>Order Online</a>
+        <a href="catering.html">Catering</a>
+      </nav>
+      <a class="btn btn_forest header-cta">Reservations</a>
+      <button class="menu-toggle" type="button" aria-label="Open menu">
+        <img src="assets/icons/menu.svg" alt="" width="28" height="28">
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- Full Menu: switching tabs needs JavaScript (added later).
+         All four category cards are here; only Appetizers is shown for now. -->
+    <section>
+      <div class="wrap full-menu_wrap">
+        <!-- The full-menu background block is decorative and doesn't need to be read by screen readers, so aria-hidden="true" is added -->
+        <div class="block full-menu_block" aria-hidden="true"></div>
+        <div class="full-menu_head">
+          <h1 class="display full-menu_title">Full<br class="br-md"> Menu</h1>
+          <!-- Each arrow is wrapped in a span so it can be styled on its own / the arrows are decorative, so aria-hidden="true" hides them from screen readers -->
+          <div class="menu-tabs">
+            <button class="menu-tab" type="button" aria-pressed="true" data-tab="appetizers">Appetizers <span class="menu-tab_arrow" aria-hidden="true">→</span></button>
+            <button class="menu-tab" type="button" aria-pressed="false" data-tab="mains">Mains <span class="menu-tab_arrow" aria-hidden="true">→</span></button>
+            <button class="menu-tab" type="button" aria-pressed="false" data-tab="sides">Sides <span class="menu-tab_arrow" aria-hidden="true">→</span></button>
+            <button class="menu-tab" type="button" aria-pressed="false" data-tab="drinks">Drinks <span class="menu-tab_arrow" aria-hidden="true">→</span></button>
+          </div>
+        </div>
+
+      <!-- Menu Panels -->
+        <div class="menu-card" data-panel="appetizers">
+          <h2 class="menu-card_label">Appetizers</h2>
+          <div class="dish">
+            <div class="dish_info">
+              <h3 class="display dish_name">Seasonal Vegetable Spring Rolls</h3>
+              <p class="dish_desc">Local organic vegetables and herbs in rice paper, homemade peanut dip</p>
+              <ul class="tags">
+                <li class="tag">Gluten-free</li>
+              </ul>
+            </div>
+            <p class="display dish_price">$9</p>
+          </div>
+
+          <div class="dish">
+            <div class="dish_info">
+              <h3 class="display dish_name">Spicy Chickpea Hummus</h3>
+              <p class="dish_desc">Organic chickpeas, tahini, chili flakes, house-baked pita chips</p>
+              <ul class="tags">
+                <li class="tag">Nut-free</li>
+              </ul>
+            </div>
+            <p class="display dish_price">$8</p>
+          </div>
+
+          <div class="dish">
+            <div class="dish_info">
+              <h3 class="display dish_name">Stuffed Mushrooms</h3>
+              <p class="dish_desc">Portobello, quinoa, spinach and local herbs, baked</p>
+              <ul class="tags">
+                <li class="tag">Gluten-free</li>
+                <li class="tag">Nut-free</li>
+              </ul>
+            </div>
+            <p class="display dish_price">$10</p>
+          </div>
+        </div>
+
+        <!-- Main Dishes info -->
+        <div class="menu-card" data-panel="mains" hidden>
+          <h2 class="menu-card_label">Main Dishes</h2>
+          <div class="dish">
+            <div class="dish_info">
+              <h3 class="display dish_name">Plant Palette Burger</h3>
+              <p class="dish_desc">Black bean and quinoa patty, avocado, vegan aioli, whole-grain bun</p>
+              <ul class="tags">
+                <li class="tag">Nut-free</li>
+              </ul>
+            </div>
+            <p class="display dish_price">$14</p>
+          </div>
+
+          <div class="dish">
+            <div class="dish_info">
+              <h3 class="display dish_name">Creamy Cashew Alfredo Pasta</h3>
+              <p class="dish_desc">Fettuccine in cashew cream with zucchini and spinach</p>
+              <ul class="tags">
+                <li class="tag">Gluten-free</li>
+                <li class="tag">Nut-free</li>
+              </ul>
+            </div>
+            <p class="display dish_price">$16</p>
+          </div>
+
+          <div class="dish">
+            <div class="dish_info">
+              <h3 class="display dish_name">Spicy Lentil Tacos</h3>
+              <p class="dish_desc">Corn tortillas, spiced lentils, avocado salsa, pickled red onion</p>
+              <ul class="tags">
+                <li class="tag">Gluten-free</li>
+                <li class="tag">Nut-free</li>
+              </ul>
+            </div>
+            <p class="display dish_price">$12</p>
+          </div> 
+
+          <div class="dish">
+            <div class="dish_info">
+              <h3 class="display dish_name">Roasted Cauliflower Steak</h3>
+              <p class="dish_desc">Herb chimichurri, sautéed kale, brown rice</p>
+              <ul class="tags">
+                <li class="tag">Gluten-free</li>
+                <li class="tag">Nut-free</li>
+              </ul>
+            </div>
+            <p class="display dish_price">$15</p>
+          </div>
+        </div>
+
+        <div class="menu-card" data-panel="sides" hidden>
+          <h2 class="menu-card_label">Sides</h2>
+          <div class="dish">
+            <div class="dish_info">
+              <h3 class="display dish_name">Quinoa Salad</h3>
+              <p class="dish_desc">Local quinoa, cucumber, cherry tomatoes, parsley, lemon vinaigrette</p>
+              <ul class="tags">
+                <li class="tag">Gluten-free</li>
+                <li class="tag">Nut-free</li>
+              </ul>
+            </div>
+            <p class="display dish_price">$6</p>
+          </div>
+
+          <div class="dish">
+            <div class="dish_info">
+              <h3 class="display dish_name">Sweet Potato Fries</h3>
+              <p class="dish_desc">Oven-baked, with smoky chipotle mayo</p>
+              <ul class="tags">
+                <li class="tag">Gluten-free</li>
+                <li class="tag">Nut-free</li>
+              </ul>
+            </div>
+            <p class="display dish_price">$5</p>
+          </div>
+
+          <div class="dish">
+            <div class="dish_info">
+              <h3 class="display dish_name">Sautéed Seasonal Greens</h3>
+              <p class="dish_desc">Local greens with garlic and olive oil</p>
+              <ul class="tags">
+                <li class="tag">Gluten-free</li>
+                <li class="tag">Nut-free</li>
+              </ul>
+            </div>
+            <p class="display dish_price">$7</p>
+          </div>
+        </div>
+
+        <div class="menu-card" data-panel="drinks" hidden>
+          <h2 class="menu-card_label">Drinks</h2>
+          <div class="dish">
+            <div class="dish_info">
+              <h3 class="display dish_name">House-Made Lemonade</h3>
+              <p class="dish_desc">Fresh lemons, organic cane sugar, garden mint</p>
+            </div>
+            <p class="display dish_price">$4</p>
+          </div>
+
+          <div class="dish">
+            <div class="dish_info">
+              <h3 class="display dish_name">Organic Herbal Iced Tea</h3>
+              <p class="dish_desc">Locally sourced herbs, steeped and chilled</p>
+            </div>
+            <p class="display dish_price">$3</p>
+          </div>
+
+          <div class="dish">
+            <div class="dish_info">
+              <h3 class="display dish_name">Coconut Water Smoothie</h3>
+              <p class="dish_desc">Coconut water, banana and a hint of vanilla</p>
+            </div>
+            <p class="display dish_price">$5</p>
+          </div>
+
+          <div class="dish">
+            <div class="dish_info">
+              <h3 class="display dish_name">Craft Local Beer</h3>
+              <p class="dish_desc">Rotating selection from local breweries</p>
+            </div>
+            <p class="display dish_price">$6</p>
+          </div>
+
+          <div class="dish">
+            <div class="dish_info">
+              <h3 class="display dish_name">Organic Fair-Trade Coffee</h3>
+              <p class="dish_desc">Fair-trade beans, served hot or iced</p>
+            </div>
+            <p class="display dish_price">$3</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Seasonal Specials -->
+    <section class="seasonal">
+      <div class="wrap seasonal_wrap">
+        <div class="seasonal_copy">
+          <h2 class="display seasonal_title">Seasonal<br> Specials</h2>
+          <p class="seasonal_text">Built around what Ottawa Valley farms are harvesting this month. Here until the season runs out.</p>
+        </div>
+        <div class="seasonal_items">
+          <article class="special">
+            <p class="display special_price">$11</p>
+            <div class="special_info">
+              <h3 class="display special_name">Roasted Squash Soup</h3>
+              <p class="special_desc">Coconut, ginger, toasted pumpkin seeds</p>
+              <ul class="tags">
+                <li class="tag tag_outline">Gluten-free</li>
+                <li class="tag tag_outline">Nut-free</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="special special_forest">
+            <p class="display special_price">$15</p>
+            <div class="special_info">
+              <h3 class="display special_name">Apple &amp; Fennel Salad</h3>
+              <p class="special_desc">Candied pecans, maple-cider vinaigrette</p>
+              <ul class="tags">
+                <li class="tag tag_outline">Gluten-free</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Family dining photo -->
+    <div>
+      <div class="wrap family-photo_wrap">
+        <!-- The family-photo background block is decorative and doesn't need to be read by screen readers, so aria-hidden="true" is added -->
+        <div class="block family-photo_block" aria-hidden="true"></div>
+        <img class="family-photo_img" src="assets/images/family-dining.jpg" alt="Family dining at Plant Palette" width="1200" height="1200">
+      </div>
+    </div>
+
+    <!-- Kids & Family -->
+    <section id="kids">
+      <div class="wrap wrap_flush kids_wrap">
+        <div class="family-card">
+        <!-- I asked AI how to make the & symbol look like it does in Figma; it suggested using &amp; and wrapping it in <em> -->
+          <h2 class="display family-card_title">Kids’ Menu <em>&amp;</em><br> Family Info</h2>
+          <dl>
+            <div class="info-row"><dt>High Chairs</dt><dd>Available on request</dd></div>
+            <div class="info-row"><dt>Kids’ Portions</dt><dd>Smaller plates</dd></div>
+            <div class="info-row"><dt>Allergy Support</dt><dd>Ask our team</dd></div>
+          </dl>
+        </div>
+        
+        <div class="kids-card">
+          <div class="kid-dish">
+            <p class="display kid-dish_price">$10</p>
+            <div class="kid-dish_info">
+              <h3 class="kid-dish_name">Mac &amp; Cheeze</h3>
+              <p class="kid-dish_desc">Oat-milk cheese sauce, steamed broccoli</p>
+              <ul class="tags">
+                <li class="tag tag_cream">Nut-free</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="kid-dish">
+            <p class="display kid-dish_price">$11</p>
+            <div class="kid-dish_info">
+              <h3 class="kid-dish_name">Veggie Sliders</h3>
+              <p class="kid-dish_desc">Two mini black-bean patties, sweet potato fries</p>
+              <ul class="tags">
+                <li class="tag tag_cream">Nut-free</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Nutrition & Allergens -->
+    <section class="nutrition">
+      <div class="wrap nutrition_wrap">
+        <div>
+          <h2 class="display nutrition_title">Nutrition &amp; Allergen Guide</h2>
+          <p class="nutrition_text">Every dish lists its ingredients and allergens. The full guide adds calories, protein and sugar for each plate.</p>
+        </div>
+        <!-- Wrapped in a span so the arrow can be styled on its own / the arrow is decorative, so aria-hidden="true" hides it from screen readers -->
+        <a class="btn btn_cream">Download PDF <span class="btn_arrow" aria-hidden="true">→</span></a>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="wrap site-footer_inner">
+      <address class="footer-contact">
+        <span>123 Bank St, Ottawa</span>
+        <a href="tel:+16135550123">(613) 555-0123</a>
+      </address>
+      <div class="footer-right">
+        <nav class="footer-links" aria-label="Footer">
+          <!-- None of the following three have links -->
+          <a>Careers</a>
+          <a>Blog</a>
+          <a>Privacy Policy</a>
+        </nav>
+        <div class="footer-social">
+          <a href="#" aria-label="Instagram"><img src="assets/icons/instagram.svg" alt="" width="36" height="36"><img class="hover-img" src="assets/icons/instagram-hover.svg" alt="" width="36" height="36"></a>
+          <a href="#" aria-label="Facebook"><img src="assets/icons/facebook.svg" alt="" width="36" height="36"><img class="hover-img" src="assets/icons/facebook-hover.svg" alt="" width="36" height="36"></a>
+          <a href="#" aria-label="TikTok"><img src="assets/icons/tiktok.svg" alt="" width="36" height="36"><img class="hover-img" src="assets/icons/tiktok-hover.svg" alt="" width="36" height="36"></a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to top button -->
+  <a class="to-top" href="#top" aria-label="Back to top"><img src="assets/icons/arrow-up.svg" alt="" width="20" height="20"></a>
+</body>
+</html>
