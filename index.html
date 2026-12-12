@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HOME - Plant Palette</title>
+
+  <!-- Asked AI to write the code that imports the Google Fonts used in Figma -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400..700&family=Fraunces:ital,opsz,wght,SOFT,WONK@0,9..144,400..600,0..100,0..1;1,9..144,400..600,0..100,0..1&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+
+  <!-- Header (fixed top) -->
+  <header class="site-header">
+    <div class="wrap site-header_inner">
+      <a class="site-header_logo" href="index.html"><img src="assets/icons/logo.svg" alt="Plant Palette" width="124" height="46"></a>
+      <nav class="site-nav" aria-label="Main">
+        <!-- I told AI the current page needs to be marked in the nav bar; AI used the aria-current="page" attribute to mark it -->
+        <a href="index.html" aria-current="page">Home</a>
+        <a href="menu.html">Menu</a>
+        <!-- This item has no page yet, so no link is attached -->
+        <a>Our Story</a>
+        <!-- This item has no page yet, so no link is attached -->
+        <a>Order Online</a>
+        <a href="catering.html">Catering</a>
+      </nav>
+      <a class="btn btn_forest header-cta">Reservations</a>
+      <button class="menu-toggle" type="button" aria-label="Open menu">
+        <img src="assets/icons/menu.svg" alt="" width="28" height="28">
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section>
+      <div class="wrap wrap_flush hero_wrap">
+        <!-- The hero block doesn't need to be read by screen readers, so aria-hidden="true" is added -->
+        <div class="block hero_block" aria-hidden="true"></div>
+        <img class="hero_photo" src="assets/images/hero.jpg" alt="Plant Palette dining room" width="1440" height="1024">
+        <div class="hero_card">
+          <h1 class="display hero_title">Eat well,<br><em>together.</em></h1>
+          <!-- Wrapped in a span so the arrow can be styled on its own / the arrow is decorative, so aria-hidden="true" hides it from screen readers -->
+          <a class="btn btn_mustard btn_block">Reservations <span class="btn_arrow" aria-hidden="true">→</span></a>
+          <a class="link-row" href="menu.html">Menu <span class="link-row_arrow" aria-hidden="true">→</span></a>
+          <a class="link-row">Order Online <span class="link-row_arrow" aria-hidden="true">→</span></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Our Story -->
+    <section id="our-story">
+      <div class="wrap wrap_flush story_wrap">
+        <div class="block story_block" aria-hidden="true"></div>
+        <img class="story_photo" src="assets/images/farm-kitchen.jpg" alt="Plant Palette farm and kitchen" width="1440" height="1024">
+        <div class="story_card">
+          <h2 class="display story_title">Our Story</h2>
+          <p class="story_text">Plant Palette began with a simple belief: plant-based food can be both deeply enjoyable and truly nourishing. Every dish starts with a local farmer and ends on your plate, a celebration of food, people and the planet.</p>
+          <a class="text-link">Read Our Story <span aria-hidden="true">→</span></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Special Events -->
+    <section class="events">
+      <div class="wrap events_wrap">
+        <h2 class="display events_title">Special Events</h2>
+        <p class="events_lede">Supper clubs, cooking workshops and community gatherings, all built around the season’s harvest. Spaces are limited, so reserve early.</p>
+        <ul class="events_list">
+          <li class="event">
+            <div class="event_card">
+              <p class="eyebrow">Supper club</p>
+              <h3 class="display event_title">Winter Harvest Supper Club</h3>
+              <p class="event_meta">6:30 pm - Five-course tasting - $65 per guest</p>
+            </div>
+            <!-- Text is wrapped in spans so each part can be styled with its own class -->
+            <p class="event_badge event_badge_mustard"><span class="event_day">12</span><span class="event_month">Dec</span></p>
+          </li>
+          <li class="event">
+            <div class="event_card">
+              <p class="eyebrow">Workshop</p>
+              <h3 class="display event_title">Plant-Based Comfort Classics Cooking Class</h3>
+              <p class="event_meta">2:00 pm - Hands-on, 12 seats - $55 per guest</p>
+            </div>
+            <!-- Text is wrapped in spans so each part can be styled with its own class -->
+            <p class="event_badge event_badge_leaf"><span class="event_day">17</span><span class="event_month">Jan</span></p>
+          </li>
+          <li class="event">
+            <div class="event_card">
+              <p class="eyebrow">Community</p>
+              <h3 class="display event_title">Meet the Farmers Brunch</h3>
+              <p class="event_meta">11:00 am - Family friendly - $35 per guest</p>
+            </div>
+            <!-- Text is wrapped in spans so each part can be styled with its own class -->
+            <p class="event_badge event_badge_terracotta"><span class="event_day">07</span><span class="event_month">Feb</span></p>
+          </li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="wrap site-footer_inner">
+      <address class="footer-contact">
+        <span>123 Bank St, Ottawa</span>
+        <a href="tel:+16135550123">(613) 555-0123</a>
+      </address>
+      <div class="footer-right">
+        <nav class="footer-links" aria-label="Footer">
+          <!-- None of the following three have links -->
+          <a>Careers</a>
+          <a>Blog</a>
+          <a>Privacy Policy</a>
+        </nav>
+        <div class="footer-social">
+          <a href="#" aria-label="Instagram"><img src="assets/icons/instagram.svg" alt="" width="36" height="36"><img class="hover-img" src="assets/icons/instagram-hover.svg" alt="" width="36" height="36"></a>
+          <a href="#" aria-label="Facebook"><img src="assets/icons/facebook.svg" alt="" width="36" height="36"><img class="hover-img" src="assets/icons/facebook-hover.svg" alt="" width="36" height="36"></a>
+          <a href="#" aria-label="TikTok"><img src="assets/icons/tiktok.svg" alt="" width="36" height="36"><img class="hover-img" src="assets/icons/tiktok-hover.svg" alt="" width="36" height="36"></a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to top button -->
+  <a class="to-top" href="#top" aria-label="Back to top"><img src="assets/icons/arrow-up.svg" alt="" width="20" height="20"></a>
+</body>
+</html>
